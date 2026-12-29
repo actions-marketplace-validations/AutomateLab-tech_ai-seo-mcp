@@ -130,7 +130,7 @@ The Action builds the auditor from the pinned ref, runs `audit_page` on each URL
 ---
 
 <details>
-<summary>MCP tool surface (19 tools)</summary>
+<summary>MCP tool surface (20 tools)</summary>
 
 | Tool | Purpose |
 |------|---------|
@@ -175,3 +175,7 @@ To report a vulnerability, see [SECURITY.md](./SECURITY.md).
 MIT - see [LICENSE](./LICENSE).
 
 Built by [automatelab.tech](https://automatelab.tech)
+
+## Maintenance and verification
+
+See [the maintenance guide](docs/maintenance-guide.md) for interpretation limits, current tool names where applicable, and reproducible verification.
